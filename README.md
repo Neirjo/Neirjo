@@ -26,13 +26,13 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About me
 
 I am a software developer and cybersecurity enthusiast focused on building reliable web applications, automation scripts, and defensive security utilities. My work bridges clean front-end interfaces with structured back-end logic and system-level security practices.
 
 ```yaml
 developer:
-  name: "João Guilherme Nerjo"
+  name: "Nerjo"
   handle: "@Neirjo"
   location: "Brazil"
   core_interests:
